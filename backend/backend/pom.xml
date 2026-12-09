@@ -48,6 +48,11 @@
             <artifactId>mysql-connector-j</artifactId>
             <scope>runtime</scope>
         </dependency>
+         <properties>
+             <sonar.host.url>http://localhost:9000</sonar.host.url>
+             <sonar.projectKey>spring-projet</sonar.projectKey>
+         </properties>
+             
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
